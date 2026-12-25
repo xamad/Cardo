@@ -1,0 +1,12 @@
+# Never commit: flash backups (NVS holds Wi-Fi passwords and tokens), builds, SD card contents.
+*.bin
+backup*/
+build/
+sdcard/
+logs/
+reports/
+notes/
+hosts_*.json
+wifi_map_*.json
+resume.json
+sdkconfig

@@ -1,0 +1,17 @@
+{
+    "manufacturer": "m5stack",
+    "type": "m5stack-cardputer",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "m5stack-cardputer",
+            "sdkconfig_append": [
+                "CONFIG_SPIRAM=n",
+                "CONFIG_FIRMWARE_OTA_DISABLED=y",
+                "CONFIG_USE_MULTILINE_CHAT_MESSAGE=y",
+                "CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y",
+                "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME=\"partitions/v2/8m.csv\""
+            ]
+        }
+    ]
+}
